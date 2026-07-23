@@ -1,0 +1,15 @@
+categoria,producto,unidades,ventas_netas,utilidad_bruta,margen_bruto_pct
+Tecnologia,Portatil basico,669,1714639832.0,355760028.0,20.75
+Hogar y oficina,Silla ergonomica,1001,875006774.0,321747825.0,36.77
+Hogar y oficina,Escritorio compacto,1056,699676463.0,272211134.0,38.91
+Tecnologia,Monitor 24 pulgadas,635,451949118.0,157723061.0,34.9
+Moda,Tenis running,935,332684595.0,140418476.0,42.21
+Moda,Chaqueta impermeable,998,283160995.0,131934755.0,46.59
+Hogar y oficina,Kit de cocina,1081,229576086.0,116749929.0,50.85
+Moda,Mochila urbana,989,162561266.0,84523665.0,51.99
+Tecnologia,Teclado mecanico,631,176519807.0,78606041.0,44.53
+Tecnologia,Audifonos inalambricos,617,138566466.0,67630335.0,48.81
+Hogar y oficina,Lampara LED,899,112290192.0,62989729.0,56.1
+Moda,Camiseta deportiva,1014,94543569.0,55997691.0,59.23
+Hogar y oficina,Termo acero,978,78394244.0,48880533.0,62.35
+Moda,Botella deportiva,1033,66023918.0,44094816.0,66.79
